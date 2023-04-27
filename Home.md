@@ -61,6 +61,15 @@ f) Using MAC address filtering to prevent unknown access to your network.
 
 UpGuard protects business from data breaches, identifies  all of data leak and helps  continuously monitor the security posture.
 
+Things I want to know is there are lot of things that I don't know. I am looking to go further study and learn how to apply it. 
+
+****CITATION****
+https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/
+
+https://gcit.enschool.org/ourpages/auto/2017/8/2/56105037/220%20901%20Cheat%20Sheet%202017.pdf
+
+https://www.upguard.com/blog/smb-port
+
 
 
 
